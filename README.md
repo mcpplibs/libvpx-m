@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libvpx) as the `libvpx` feature (`import mcpplibs.mwrap.libvpx;`). This repository and its published packages stay as they are and get no new releases.
+
 # libvpx
 
 > libvpx, the VP9 video codec, and libwebm, the WebM container, through C++23 modules.
