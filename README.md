@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libvpx) as the `libvpx` feature (`import mcpplibs.mwrap.libvpx;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`libvpx`](https://github.com/mcpplibs/mwrap/tree/main/modules/libvpx) is maintained; it gets no new releases.
 
 # libvpx
 
